@@ -1,3 +1,7 @@
+# WARNING!
+
+This is going to be archived because we are going to make a remastered version that would completely outperform OpenAuto... or at least that is what I think. You'll see!
+
 # Introduction
 
 Hello there! Ever wanted a free and open source version of GrokBot that you, yes you, can control? Introducing **OpenAuto**, an application using Qwen, a local open-source model and some python libraries like `pyautogui` for controlling your system, `os` for other operating system operations, and `yt-dlp` for searching YouTube.
